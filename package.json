@@ -1,0 +1,70 @@
+{
+  "name": "@rdsofthouse/medusa-plugin-frisbii-pay",
+  "version": "0.1.0-beta.3",
+  "description": "Frisbii/Reepay payment provider for Medusa v2",
+  "author": "rdsofthouse",
+  "license": "MIT",
+  "main": ".medusa/server",
+  "types": ".medusa/server/src/index.d.ts",
+  "files": [
+    ".medusa/server"
+  ],
+  "exports": {
+    "./package.json": "./package.json",
+    "./admin": {
+      "import": "./.medusa/server/src/admin/index.mjs",
+      "require": "./.medusa/server/src/admin/index.js",
+      "default": "./.medusa/server/src/admin/index.js"
+    },
+    "./providers/*": "./.medusa/server/src/providers/*/index.js",
+    "./modules/*": "./.medusa/server/src/modules/*/index.js",
+    "./.medusa/server/src/modules/*": "./.medusa/server/src/modules/*/index.js",
+    "./workflows": "./.medusa/server/src/workflows/index.js",
+    ".": "./.medusa/server/index.js"
+  },
+  "scripts": {
+    "build": "medusa plugin:build",
+    "watch": "medusa plugin:watch",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@medusajs/admin-sdk": "^2.13.0",
+    "@medusajs/framework": "^2.13.0",
+    "@medusajs/icons": "^2.0.0",
+    "@medusajs/medusa": "^2.13.0",
+    "@medusajs/ui": "^4.0.0",
+    "react": "^18.0.0"
+  },
+  "devDependencies": {
+    "@medusajs/admin-sdk": "^2.13.5",
+    "@medusajs/framework": "^2.13.0",
+    "@medusajs/icons": "^2.0.0",
+    "@medusajs/medusa": "^2.13.0",
+    "@medusajs/types": "^2.13.5",
+    "@medusajs/ui": "^4.0.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "react": "^18.0.0",
+    "typescript": "^5.3.0"
+  },
+  "keywords": [
+    "medusa",
+    "medusa-plugin",
+    "medusa-plugin-payment",
+    "frisbii",
+    "reepay",
+    "payment",
+    "payment-gateway"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RadarsofthouseDev/medusa-plugin-frisbii-pay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RadarsofthouseDev/medusa-plugin-frisbii-pay/issues"
+  },
+  "homepage": "https://github.com/RadarsofthouseDev/medusa-plugin-frisbii-pay#readme",
+  "engines": {
+    "node": ">=20"
+  }
+}

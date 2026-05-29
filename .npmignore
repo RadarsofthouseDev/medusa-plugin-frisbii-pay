@@ -1,0 +1,34 @@
+﻿# -- Source & TypeScript --------------------------------------
+src/
+tsconfig.json
+
+# -- Environment & secrets ------------------------------------
+.env*
+!.env.example
+
+# -- Logs -----------------------------------------------------
+*.log
+
+# -- Test & coverage ------------------------------------------
+coverage/
+integration-tests/
+
+# -- Documentation --------------------------------------------
+docs/
+flows/
+plans/
+CLAUDE.md
+README.md
+
+# -- Version control ------------------------------------------
+.git/
+.gitignore
+.github/
+
+# -- Editor & IDE ---------------------------------------------
+.idea/
+.vscode/
+
+# -- Project-specific -----------------------------------------
+.playwright-mcp/
+debug/
