@@ -2,7 +2,7 @@
   "name": "@rdsofthouse/medusa-plugin-frisbii-pay",
   "version": "0.1.0-beta.3",
   "description": "Frisbii/Reepay payment provider for Medusa v2",
-  "author": "rdsofthouse",
+  "author": "Radarsofthouse",
   "license": "MIT",
   "main": ".medusa/server",
   "types": ".medusa/server/src/index.d.ts",
